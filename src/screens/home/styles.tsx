@@ -78,6 +78,12 @@ export const styles = StyleSheet.create({
     textAlign:"center",
     marginTop:270,
     color:"#F2F2F2",
+  },
+  buttomdelete:{
+   backgroundColor :"#E23C44",
+   alignItems:"center",
+   justifyContent:"center",
   }
+  
 
 })
